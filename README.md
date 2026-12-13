@@ -2,9 +2,7 @@
 
 3D prototyp Masarykova náměstí v Jihlavě (domy č. 2–6, cca 50 m). Ovládání: WASD pohyb, Shift běh, mezerník skok, myš rozhlížení, C nebo 1–4 srovnání s fotkami, K licence fotek.
 
-Hrát: https://jakubkrasny.github.io/jihlava-hra/
-
-Odkaz výše přesměrovává na vlastní doménu: https://jakubkrasny.cz/jihlava-hra/
+Hrát: https://jakubkrasny.cz/jihlava-hra/
 
 Fotografie jsou pod licencemi CC BY / CC BY-SA. Autoři a licence jsou uvedeni ve hře pod klávesou K a níže.
 
