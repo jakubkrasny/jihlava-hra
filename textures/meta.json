@@ -1,0 +1,93 @@
+{
+  "origin_elevation_m": 521.592,
+  "sidewalk_width_m": 4.5,
+  "sidewalk_kerb_m": 0.1,
+  "sidewalk_kerb_note": "Výška obruby není v datech. 10 cm je odhad, DMR 5G obruby pod 15 cm nerozliší.",
+  "carriageway_width_m": 6.5,
+  "carriageway_note": "Šířka vozovky není v OSM. 6,5 m je odhad ze specifikace (6–7 m) podél osy way 173249069 / 744085650.",
+  "houses": {
+    "1": {
+      "eave_m": 11.0,
+      "ridge_m": 25.9,
+      "front_zone_m": 17.4,
+      "texture": "facade_1.jpg",
+      "placeholder": false,
+      "gable": false,
+      "pixel_aspect": 0.373,
+      "note": "Čelní snímek srovnaný perspektivní transformací na obdélník o poměru stran fasády.",
+      "plaster": "#f1e4cd",
+      "roof_hex": "#bb5f39",
+      "tower_hex": "#ba7c6b"
+    },
+    "2": {
+      "eave_m": 15.93,
+      "ridge_m": 21.3,
+      "front_zone_m": 17.2,
+      "texture": "facade_2.jpg",
+      "placeholder": false,
+      "gable": false,
+      "pixel_aspect": 1.77,
+      "note": "Čelní snímek srovnaný perspektivní transformací na obdélník o poměru stran fasády.",
+      "plaster": "#b2b895",
+      "roof_hex": "#6e675f"
+    },
+    "4": {
+      "eave_m": 15.12,
+      "ridge_m": 18.8,
+      "front_zone_m": 15.8,
+      "texture": "facade_4.jpg",
+      "placeholder": false,
+      "gable": true,
+      "pixel_aspect": 1.821,
+      "note": "Čelní snímek srovnaný perspektivní transformací na obdélník o poměru stran fasády.",
+      "plaster": "#e4d0ae",
+      "roof_hex": "#7a4030",
+      "gable_frac": 0.16
+    },
+    "6": {
+      "eave_m": 13.95,
+      "ridge_m": 17.6,
+      "front_zone_m": 13.7,
+      "texture": "facade_6.jpg",
+      "placeholder": false,
+      "gable": false,
+      "pixel_aspect": 1.885,
+      "note": "Čelní snímek srovnaný perspektivní transformací na obdélník o poměru stran fasády.",
+      "plaster": "#c3d3c6",
+      "roof_hex": "#6e675f"
+    },
+    "3": {
+      "eave_m": 14.6,
+      "ridge_m": 19.2,
+      "front_zone_m": 16.3,
+      "texture": "facade_3.jpg",
+      "placeholder": "partial",
+      "gable": false,
+      "note": "Horní patra jsou ze šikmého snímku street_view_row_south_oblique.jpg (stín, dráty, bez přízemí). Barva přízemí je ze sluncem osvíceného okraje téhož domu na house_02_96_front.jpg. Okna v přízemí nejsou — chybí snímek.",
+      "plaster": "#d8c7ce",
+      "roof_hex": "#6e675f"
+    },
+    "5": {
+      "eave_m": 15.0,
+      "ridge_m": 19.5,
+      "front_zone_m": 16.3,
+      "texture": "facade_5.jpg",
+      "placeholder": "partial-edges",
+      "gable": false,
+      "note": "Celkový snímek č. p. 91 neexistuje. Okraje jsou výřezy z house_04_92_front.jpg a house_06_90_front.jpg (omítka, římsa). Střed je jen naměřená béžová barva, bez oken.",
+      "plaster": "#aba39b",
+      "roof_hex": "#6e675f"
+    },
+    "7": {
+      "eave_m": 12.2,
+      "ridge_m": 17.9,
+      "front_zone_m": 12.6,
+      "texture": "facade_7.jpg",
+      "placeholder": "colour-only",
+      "gable": false,
+      "roof_hex": "#b1e2fc",
+      "note": "house_07_89_front.jpg je šikmý pohled na nároží s cibulovou vížkou. Čelní fasáda do náměstí z něj nejde srovnat bez domýšlení oken, proto je na zdi jen barva omítky ze snímku.",
+      "plaster": "#979699"
+    }
+  }
+}

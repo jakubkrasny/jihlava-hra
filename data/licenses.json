@@ -1,0 +1,327 @@
+[
+ {
+  "file": "house_01_radnice_front.jpg",
+  "verified_valid_image": true,
+  "format": "JPEG",
+  "pixels": [
+   2048,
+   1434
+  ],
+  "bytes": 1278047,
+  "commons_title": "File:Jihlava náměstí radnice 2.jpg",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Jihlava_náměstí_radnice_2.jpg",
+  "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jihlava_n%C3%A1m%C4%9Bst%C3%AD_radnice_2.jpg",
+  "author": "VitVit",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons_description": "Jihlavská radnice na Masarykové náměstí",
+  "date_original": "2025-11-07 13:06:09",
+  "exif_gps": [
+   null,
+   null
+  ],
+  "sha1": "ed6ee1b81e2c0655ca4ae9bf814489741bc6c4ef",
+  "depicts_note": "č.o.1 Radnice – frontal facade, shows č.o.2 at right edge"
+ },
+ {
+  "file": "street_view_radnice_and_row_1.jpg",
+  "verified_valid_image": true,
+  "format": "JPEG",
+  "pixels": [
+   2048,
+   1121
+  ],
+  "bytes": 3002483,
+  "commons_title": "File:Jihlava náměstí s radnicí.jpg",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Jihlava_náměstí_s_radnicí.jpg",
+  "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Jihlava_n%C3%A1m%C4%9Bst%C3%AD_s_radnic%C3%AD.jpg",
+  "author": "VitVit",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons_description": "Jihlava, Masarykovo náměstí a radnice",
+  "date_original": "2025-11-07 13:09:08",
+  "exif_gps": [
+   null,
+   null
+  ],
+  "sha1": "d4826d0f5b4fa88946188a0dd98fe4dca2676c4c",
+  "depicts_note": "street-level from square: Radnice with neighbours, lamps, cobbles, bus shelter"
+ },
+ {
+  "file": "street_view_radnice_and_row_2.jpg",
+  "verified_valid_image": true,
+  "format": "JPEG",
+  "pixels": [
+   3072,
+   2109
+  ],
+  "bytes": 3467311,
+  "commons_title": "File:Jihlava 03.jpg",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Jihlava_03.jpg",
+  "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Jihlava_03.jpg",
+  "author": "PaulT (Gunther Tschuch)",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons_description": "Town hall in Jihlava",
+  "date_original": "2023-05-13 10:14:50",
+  "exif_gps": [
+   "49.396169",
+   "15.590314"
+  ],
+  "sha1": "1bd68c94b5ce747f78556372a69e179ef1358839",
+  "depicts_note": "street-level from square: Radnice, N neighbour arcades and green č.o.2"
+ },
+ {
+  "file": "street_view_row_south_oblique.jpg",
+  "verified_valid_image": true,
+  "format": "JPEG",
+  "pixels": [
+   4608,
+   3456
+  ],
+  "bytes": 3295880,
+  "commons_title": "File:Radnicejihlava.jpg",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Radnicejihlava.jpg",
+  "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Radnicejihlava.jpg",
+  "author": "Natálie Kristýnková",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons_description": "Komplex radnice",
+  "date_original": "2016-05-20",
+  "exif_gps": [
+   null,
+   null
+  ],
+  "sha1": "24efa0999ea5e6712ccf5194511e01a7c3ecb0ed",
+  "depicts_note": "oblique street-level view along facade line from the south side: Radnice and row č.o.2..."
+ },
+ {
+  "file": "street_view_radnice_bus.jpg",
+  "verified_valid_image": true,
+  "format": "JPEG",
+  "pixels": [
+   3468,
+   4056
+  ],
+  "bytes": 3633253,
+  "commons_title": "File:RadniceBusJihlava.jpg",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:RadniceBusJihlava.jpg",
+  "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/RadniceBusJihlava.jpg",
+  "author": "Zaerikk",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons_description": "Pohled na jihlavskou radnici s autobusem místního dopravního podniku Solaris Urbino 12",
+  "date_original": "2022-06-17 12:42:55",
+  "exif_gps": [
+   null,
+   null
+  ],
+  "sha1": "7de7d22332fd53b008b976ee982994ee3accd558",
+  "depicts_note": "Radnice with street/cobbles and bus, from the south"
+ },
+ {
+  "file": "house_01_radnice_front_2.jpg",
+  "verified_valid_image": true,
+  "format": "JPEG",
+  "pixels": [
+   2560,
+   1920
+  ],
+  "bytes": 2160366,
+  "commons_title": "File:Radnice Jihlava.jpg",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Radnice_Jihlava.jpg",
+  "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Radnice_Jihlava.jpg",
+  "author": "Schuminka janička",
+  "credit": "Own work",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "commons_description": "Town hall - Masaryk square Jihlava",
+  "date_original": "2010",
+  "exif_gps": [
+   "49.396147",
+   "15.591131"
+  ],
+  "sha1": "23f73efc5d0389422f752cc57898da2184b8a581",
+  "depicts_note": "Radnice frontal, č.o.2 green house at right"
+ },
+ {
+  "file": "house_02_96_front.jpg",
+  "verified_valid_image": true,
+  "format": "JPEG",
+  "pixels": [
+   768,
+   1024
+  ],
+  "bytes": 537612,
+  "commons_title": "File:Jihlava,-Masarykovo-nám.-96-(2).jpg",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Jihlava,-Masarykovo-nám.-96-(2).jpg",
+  "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Jihlava%2C-Masarykovo-n%C3%A1m.-96-%282%29.jpg",
+  "author": "NoJin",
+  "credit": "Own work",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "commons_description": "Masarykovo nám. 96/2, Jihlava",
+  "date_original": "2014-06-23 00:37:09",
+  "exif_gps": [
+   null,
+   null
+  ],
+  "sha1": "83e105c8228494755bc3840609ccac7a802be2df",
+  "depicts_note": "č.o.2 č.p.96 – frontal facade"
+ },
+ {
+  "file": "house_04_92_front.jpg",
+  "verified_valid_image": true,
+  "format": "JPEG",
+  "pixels": [
+   768,
+   1024
+  ],
+  "bytes": 724931,
+  "commons_title": "File:Jihlava,-Masarykovo-nám.-92-(4).jpg",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Jihlava,-Masarykovo-nám.-92-(4).jpg",
+  "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Jihlava%2C-Masarykovo-n%C3%A1m.-92-%284%29.jpg",
+  "author": "NoJin",
+  "credit": "Own work",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "commons_description": "Masarykovo nám. 92/4, Jihlava",
+  "date_original": "2014-06-22 23:31:55",
+  "exif_gps": [
+   null,
+   null
+  ],
+  "sha1": "484854895f9b5b8561d81cc654b24285b3b8373a",
+  "depicts_note": "č.o.4 č.p.92 – frontal facade"
+ },
+ {
+  "file": "house_04_92_arkyr.jpg",
+  "verified_valid_image": true,
+  "format": "JPEG",
+  "pixels": [
+   3693,
+   2631
+  ],
+  "bytes": 2205889,
+  "commons_title": "File:Jihlava, Masarykovo náměstí 4, arkýř.jpg",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Jihlava,_Masarykovo_náměstí_4,_arkýř.jpg",
+  "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Jihlava%2C_Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_4%2C_ark%C3%BD%C5%99.jpg",
+  "author": "Palickap",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons_description": "This is a photo of a cultural monument of the Czech Republic,number:",
+  "date_original": "2016-10-08 15:20:31",
+  "exif_gps": [
+   null,
+   null
+  ],
+  "sha1": "562e723903277fb26283510cf6834139593bf87c",
+  "depicts_note": "č.o.4 – oriel detail"
+ },
+ {
+  "file": "house_04_92_portal.jpg",
+  "verified_valid_image": true,
+  "format": "JPEG",
+  "pixels": [
+   2976,
+   3968
+  ],
+  "bytes": 2712136,
+  "commons_title": "File:Jihlava, Masarykovo náměstí 4, portál.jpg",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Jihlava,_Masarykovo_náměstí_4,_portál.jpg",
+  "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Jihlava%2C_Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_4%2C_port%C3%A1l.jpg",
+  "author": "Palickap",
+  "credit": "Own work",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commons_description": "This is a photo of a cultural monument of the Czech Republic,number:",
+  "date_original": "2016-10-08 15:20:20",
+  "exif_gps": [
+   null,
+   null
+  ],
+  "sha1": "abdd1acf074efb658f713ee5bc3376f32d550aa5",
+  "depicts_note": "č.o.4 – portal detail"
+ },
+ {
+  "file": "house_06_90_front.jpg",
+  "verified_valid_image": true,
+  "format": "JPEG",
+  "pixels": [
+   768,
+   1024
+  ],
+  "bytes": 678974,
+  "commons_title": "File:Jihlava,-Masarykovo-nám.-90-(6).jpg",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Jihlava,-Masarykovo-nám.-90-(6).jpg",
+  "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Jihlava%2C-Masarykovo-n%C3%A1m.-90-%286%29.jpg",
+  "author": "NoJin",
+  "credit": "Own work",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "commons_description": "Masarykovo nám. 90/6, Jihlava",
+  "date_original": "2014-06-22 23:31:02",
+  "exif_gps": [
+   null,
+   null
+  ],
+  "sha1": "f47121204f79a85048f6beed130f0643d3e07069",
+  "depicts_note": "č.o.6 č.p.90 – frontal facade"
+ },
+ {
+  "file": "house_06_90_detail.jpg",
+  "verified_valid_image": true,
+  "format": "JPEG",
+  "pixels": [
+   1024,
+   768
+  ],
+  "bytes": 459733,
+  "commons_title": "File:Jihlava,-Masarykovo-nám.-90-(6)-detail.jpg",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Jihlava,-Masarykovo-nám.-90-(6)-detail.jpg",
+  "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Jihlava%2C-Masarykovo-n%C3%A1m.-90-%286%29-detail.jpg",
+  "author": "NoJin",
+  "credit": "Own work",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "commons_description": "Masarykovo nám. 90/6, Jihlava",
+  "date_original": "2014-06-22 23:31:00",
+  "exif_gps": [
+   null,
+   null
+  ],
+  "sha1": "a98c342a6384d875cd123075c1f16ae83c3731f9",
+  "depicts_note": "č.o.6 – detail"
+ },
+ {
+  "file": "house_07_89_front.jpg",
+  "verified_valid_image": true,
+  "format": "JPEG",
+  "pixels": [
+   1024,
+   768
+  ],
+  "bytes": 654614,
+  "commons_title": "File:Jihlava,-Masarykovo-nám.,-U-mincovny-89-(7).jpg",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Jihlava,-Masarykovo-nám.,-U-mincovny-89-(7).jpg",
+  "original_file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Jihlava%2C-Masarykovo-n%C3%A1m.%2C-U-mincovny-89-%287%29.jpg",
+  "author": "NoJin",
+  "credit": "Own work",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "commons_description": "Masarykovo nám., U mincovny 89/7, Jihlava",
+  "date_original": "2014-06-22 19:37:47",
+  "exif_gps": [
+   null,
+   null
+  ],
+  "sha1": "0968c52ca60e0254970924a867f7ea7404d085e6",
+  "depicts_note": "č.o.7 č.p.89 – corner anchor south of segment"
+ }
+]

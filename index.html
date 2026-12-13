@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Masarykovo náměstí, Jihlava</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #161814; color: #f6f1e7; font-family: "Liberation Sans", "Segoe UI", sans-serif; }
+      #app { position: fixed; inset: 0; }
+      #view { position: absolute; inset: 0; }
+      canvas { display: block; width: 100%; height: 100%; }
+      #hud { position: absolute; left: 16px; right: 16px; top: 14px; display: flex; justify-content: space-between; gap: 16px; pointer-events: none; text-shadow: 0 1px 2px #000; }
+      #hud strong { font-size: 18px; letter-spacing: 0.01em; }
+      #hud p { margin: 4px 0 0; font-size: 13px; opacity: 0.92; }
+      #help { position: absolute; left: 16px; bottom: 14px; max-width: 640px; font-size: 13px; line-height: 1.45; text-shadow: 0 1px 2px #000; }
+      #cross { position: absolute; left: 50%; top: 50%; width: 8px; height: 8px; margin: -4px; border: 1px solid #fff; border-radius: 50%; opacity: 0.7; pointer-events: none; }
+      #bar { position: absolute; right: 16px; bottom: 14px; display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+      button { background: rgba(22, 24, 20, 0.72); color: #f6f1e7; border: 1px solid rgba(246, 241, 231, 0.35); border-radius: 4px; padding: 8px 10px; font: inherit; cursor: pointer; }
+      button:hover, button.active { background: rgba(246, 241, 231, 0.16); }
+      #loader { position: absolute; inset: 0; display: grid; place-items: center; background: #161814; z-index: 5; }
+      #compare { display: none; position: absolute; top: 72px; right: 16px; width: min(420px, 38vw); background: rgba(16, 17, 14, 0.88); border: 1px solid rgba(246, 241, 231, 0.25); padding: 12px; z-index: 4; }
+      #compare img { width: 100%; display: block; }
+      #compare label { display: block; margin-top: 8px; font-size: 13px; }
+      #overlay { display: none; position: absolute; inset: 0; pointer-events: none; background-size: cover; background-position: center; z-index: 2; }
+      #credits { display: none; position: absolute; inset: 40px 10vw; overflow: auto; background: rgba(16, 17, 14, 0.94); border: 1px solid rgba(246, 241, 231, 0.3); padding: 28px 32px; z-index: 6; }
+      #credits a { color: #f0d7a2; }
+      #credits li { margin: 0 0 14px; }
+      body.shot #hud, body.shot #help, body.shot #bar, body.shot #cross, body.shot #compare, body.shot #credits { display: none !important; }
+      body.compare-on #cross { display: none; }
+    </style>
+    <script type="module" crossorigin src="./assets/index-Bs7oFlxu.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <div id="view"></div>
+      <div id="overlay"></div>
+      <div id="hud">
+        <div>
+          <strong>Masarykovo náměstí, Jihlava</strong>
+          <p id="where">východní fronta č. 2–6</p>
+        </div>
+        <div id="mode">procházka</div>
+      </div>
+      <div id="cross"></div>
+      <div id="help">Klikněte do scény. WASD nebo šipky chůze, Shift běh, mezerník skok, myš rozhlížení. C porovnání, 1–4 pohledy z fotografií, K autoři.</div>
+      <div id="bar">
+        <button type="button" data-view="0">1 Radnice</button>
+        <button type="button" data-view="1">2 Dům č. 2</button>
+        <button type="button" data-view="2">3 Dům č. 4</button>
+        <button type="button" data-view="3">4 Ulice</button>
+        <button type="button" id="credits-btn">Autoři</button>
+      </div>
+      <aside id="compare">
+        <div id="compare-title"></div>
+        <img id="compare-photo" alt="Původní fotografie" />
+        <label>Průhlednost fotografie <input id="opacity" type="range" min="0" max="80" value="0" /></label>
+        <p id="compare-note"></p>
+        <button type="button" id="back">Zpět do procházky</button>
+      </aside>
+      <aside id="credits"></aside>
+      <div id="loader">Načítám náměstí…</div>
+    </div>
+  </body>
+</html>

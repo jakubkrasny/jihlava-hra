@@ -1,0 +1,968 @@
+{
+ "description": "Real terrain elevation along the facade line of Masarykovo náměstí č.o.2–6 (Jihlava), Jihlava, from CUZK DMR 5G (airborne LiDAR bare-earth DTM, ~1 m resolution, open data, service ags.cuzk.cz/arcgis2/rest/services/dmr5g) and DMR 4G; cross-check Open-Topo-Data EU-DEM 25 m.",
+ "vertical_datum": "Bpv (Baltic after adjustment), metres a.s.l.",
+ "segment": {
+  "length_m": 51.51,
+  "start_wgs84": {
+   "lat": 49.395933210338775,
+   "lon": 15.591194135308006
+  },
+  "end_wgs84": {
+   "lat": 49.39553709551974,
+   "lon": 15.59156818745457
+  },
+  "facade_bearing_deg_from_north": 148.3,
+  "local_frame": "origin at start (north end, adjoining Radnice č.o.1); X(s)=along facade towards SSE; Y(d)=offset from facade line towards the square (positive = away from houses, into the street); Z=up"
+ },
+ "profile_summary_by_offset_from_facade": {
+  "0": {
+   "n": 22,
+   "slope_percent": -1.82,
+   "fit_start_m": 521.59,
+   "fit_end_m": 520.66,
+   "rise_over_segment_m": -0.94,
+   "raw_first": [
+    0.0,
+    521.592
+   ],
+   "raw_last": [
+    51.5,
+    520.62
+   ]
+  },
+  "2": {
+   "n": 21,
+   "slope_percent": -1.82,
+   "fit_start_m": 521.49,
+   "fit_end_m": 520.55,
+   "rise_over_segment_m": -0.94,
+   "raw_first": [
+    0.0,
+    521.47
+   ],
+   "raw_last": [
+    50.0,
+    520.511
+   ]
+  },
+  "5": {
+   "n": 21,
+   "slope_percent": -1.8,
+   "fit_start_m": 521.29,
+   "fit_end_m": 520.37,
+   "rise_over_segment_m": -0.93,
+   "raw_first": [
+    0.0,
+    521.236
+   ],
+   "raw_last": [
+    50.0,
+    520.316
+   ]
+  },
+  "10": {
+   "n": 21,
+   "slope_percent": -1.75,
+   "fit_start_m": 521.04,
+   "fit_end_m": 520.14,
+   "rise_over_segment_m": -0.9,
+   "raw_first": [
+    0.0,
+    520.988
+   ],
+   "raw_last": [
+    50.0,
+    520.157
+   ]
+  }
+ },
+ "headline": {
+  "along_facade_sidewalk_line_d2m": {
+   "slope_percent": -1.82,
+   "fall_over_full_segment_m": 0.94,
+   "fall_per_50m_m": 0.91,
+   "direction": "ground FALLS from north end (Radnice) to south end (towards č.o.7); i.e. 1.8% grade, ~0.9 m fall per 50 m (0.94 m over the full 51.5 m)"
+  },
+  "cross_slope_towards_square_percent_mean": -5.4,
+  "cross_slope_note": "ground falls ~6% from the house line toward the road/centre of the square (d=0..10 m)"
+ },
+ "eudem25m_crosscheck": [
+  {
+   "dataset": "eudem25m",
+   "elevation": 527.3426513671875,
+   "location": {
+    "lat": 49.395933,
+    "lng": 15.591194
+   }
+  },
+  {
+   "dataset": "eudem25m",
+   "elevation": 526.1357421875,
+   "location": {
+    "lat": 49.395735,
+    "lng": 15.591381
+   }
+  },
+  {
+   "dataset": "eudem25m",
+   "elevation": 526.080078125,
+   "location": {
+    "lat": 49.395537,
+    "lng": 15.591568
+   }
+  }
+ ],
+ "samples": [
+  {
+   "s_m": 0.0,
+   "d_m": 0,
+   "local_x": 35.8,
+   "local_y": -29.5,
+   "lat": 49.395933210338775,
+   "lon": 15.591194135308006,
+   "elevation_dmr5g_m": 521.592,
+   "elevation_dmr4g_m": 521.489
+  },
+  {
+   "s_m": 0.0,
+   "d_m": 2,
+   "local_x": 34.1,
+   "local_y": -30.55,
+   "lat": 49.39592369356121,
+   "lon": 15.591170660036736,
+   "elevation_dmr5g_m": 521.47,
+   "elevation_dmr4g_m": 521.489
+  },
+  {
+   "s_m": 0.0,
+   "d_m": 5,
+   "local_x": 31.55,
+   "local_y": -32.13,
+   "lat": 49.39590941839485,
+   "lon": 15.591135447129833,
+   "elevation_dmr5g_m": 521.236,
+   "elevation_dmr4g_m": 521.489
+  },
+  {
+   "s_m": 0.0,
+   "d_m": 10,
+   "local_x": 27.3,
+   "local_y": -34.76,
+   "lat": 49.39588562645093,
+   "lon": 15.591076758951662,
+   "elevation_dmr5g_m": 520.988,
+   "elevation_dmr4g_m": 521.073
+  },
+  {
+   "s_m": 2.5,
+   "d_m": 0,
+   "local_x": 37.12,
+   "local_y": -31.63,
+   "lat": 49.39591398363871,
+   "lon": 15.591212291125682,
+   "elevation_dmr5g_m": 521.54,
+   "elevation_dmr4g_m": 521.54
+  },
+  {
+   "s_m": 2.5,
+   "d_m": 2,
+   "local_x": 35.41,
+   "local_y": -32.68,
+   "lat": 49.39590446686113,
+   "lon": 15.591188815854414,
+   "elevation_dmr5g_m": 521.375,
+   "elevation_dmr4g_m": 521.489
+  },
+  {
+   "s_m": 2.5,
+   "d_m": 5,
+   "local_x": 32.86,
+   "local_y": -34.26,
+   "lat": 49.39589019169478,
+   "lon": 15.59115360294751,
+   "elevation_dmr5g_m": 521.215,
+   "elevation_dmr4g_m": 521.383
+  },
+  {
+   "s_m": 2.5,
+   "d_m": 10,
+   "local_x": 28.61,
+   "local_y": -36.89,
+   "lat": 49.39586639975086,
+   "lon": 15.591094914769338,
+   "elevation_dmr5g_m": 520.997,
+   "elevation_dmr4g_m": 521.073
+  },
+  {
+   "s_m": 5.0,
+   "d_m": 0,
+   "local_x": 38.43,
+   "local_y": -33.75,
+   "lat": 49.39589475693863,
+   "lon": 15.59123044694336,
+   "elevation_dmr5g_m": 521.65,
+   "elevation_dmr4g_m": 521.521
+  },
+  {
+   "s_m": 5.0,
+   "d_m": 2,
+   "local_x": 36.73,
+   "local_y": -34.8,
+   "lat": 49.395885240161064,
+   "lon": 15.59120697167209,
+   "elevation_dmr5g_m": 521.443,
+   "elevation_dmr4g_m": 521.521
+  },
+  {
+   "s_m": 5.0,
+   "d_m": 5,
+   "local_x": 34.18,
+   "local_y": -36.38,
+   "lat": 49.39587096499471,
+   "lon": 15.591171758765187,
+   "elevation_dmr5g_m": 521.32,
+   "elevation_dmr4g_m": 521.383
+  },
+  {
+   "s_m": 5.0,
+   "d_m": 10,
+   "local_x": 29.93,
+   "local_y": -39.01,
+   "lat": 49.39584717305078,
+   "lon": 15.591113070587015,
+   "elevation_dmr5g_m": 520.95,
+   "elevation_dmr4g_m": 520.95
+  },
+  {
+   "s_m": 7.5,
+   "d_m": 0,
+   "local_x": 39.75,
+   "local_y": -35.88,
+   "lat": 49.39587553023856,
+   "lon": 15.591248602761036,
+   "elevation_dmr5g_m": 521.482,
+   "elevation_dmr4g_m": 521.521
+  },
+  {
+   "s_m": 7.5,
+   "d_m": 2,
+   "local_x": 38.05,
+   "local_y": -36.93,
+   "lat": 49.39586601346099,
+   "lon": 15.591225127489766,
+   "elevation_dmr5g_m": 521.49,
+   "elevation_dmr4g_m": 521.521
+  },
+  {
+   "s_m": 7.5,
+   "d_m": 5,
+   "local_x": 35.49,
+   "local_y": -38.51,
+   "lat": 49.39585173829464,
+   "lon": 15.591189914582863,
+   "elevation_dmr5g_m": 521.249,
+   "elevation_dmr4g_m": 521.236
+  },
+  {
+   "s_m": 7.5,
+   "d_m": 10,
+   "local_x": 31.24,
+   "local_y": -41.14,
+   "lat": 49.395827946350714,
+   "lon": 15.591131226404691,
+   "elevation_dmr5g_m": 520.95,
+   "elevation_dmr4g_m": 520.95
+  },
+  {
+   "s_m": 10.0,
+   "d_m": 0,
+   "local_x": 41.06,
+   "local_y": -38.0,
+   "lat": 49.39585630353849,
+   "lon": 15.591266758578712,
+   "elevation_dmr5g_m": 521.45,
+   "elevation_dmr4g_m": 521.342
+  },
+  {
+   "s_m": 10.0,
+   "d_m": 2,
+   "local_x": 39.36,
+   "local_y": -39.06,
+   "lat": 49.39584678676092,
+   "lon": 15.591243283307444,
+   "elevation_dmr5g_m": 521.34,
+   "elevation_dmr4g_m": 521.342
+  },
+  {
+   "s_m": 10.0,
+   "d_m": 5,
+   "local_x": 36.81,
+   "local_y": -40.63,
+   "lat": 49.39583251159456,
+   "lon": 15.59120807040054,
+   "elevation_dmr5g_m": 521.117,
+   "elevation_dmr4g_m": 521.236
+  },
+  {
+   "s_m": 10.0,
+   "d_m": 10,
+   "local_x": 32.56,
+   "local_y": -43.27,
+   "lat": 49.39580871965064,
+   "lon": 15.591149382222367,
+   "elevation_dmr5g_m": 520.77,
+   "elevation_dmr4g_m": 520.766
+  },
+  {
+   "s_m": 12.5,
+   "d_m": 0,
+   "local_x": 42.38,
+   "local_y": -40.13,
+   "lat": 49.39583707683842,
+   "lon": 15.59128491439639,
+   "elevation_dmr5g_m": 521.216,
+   "elevation_dmr4g_m": 521.342
+  },
+  {
+   "s_m": 12.5,
+   "d_m": 2,
+   "local_x": 40.68,
+   "local_y": -41.18,
+   "lat": 49.395827560060845,
+   "lon": 15.59126143912512,
+   "elevation_dmr5g_m": 521.216,
+   "elevation_dmr4g_m": 521.342
+  },
+  {
+   "s_m": 12.5,
+   "d_m": 5,
+   "local_x": 38.12,
+   "local_y": -42.76,
+   "lat": 49.395813284894494,
+   "lon": 15.591226226218216,
+   "elevation_dmr5g_m": 520.982,
+   "elevation_dmr4g_m": 521.139
+  },
+  {
+   "s_m": 12.5,
+   "d_m": 10,
+   "local_x": 33.87,
+   "local_y": -45.39,
+   "lat": 49.39578949295056,
+   "lon": 15.591167538040045,
+   "elevation_dmr5g_m": 520.819,
+   "elevation_dmr4g_m": 520.942
+  },
+  {
+   "s_m": 15.0,
+   "d_m": 0,
+   "local_x": 43.69,
+   "local_y": -42.26,
+   "lat": 49.39581785013834,
+   "lon": 15.591303070214066,
+   "elevation_dmr5g_m": 521.27,
+   "elevation_dmr4g_m": 521.27
+  },
+  {
+   "s_m": 15.0,
+   "d_m": 2,
+   "local_x": 41.99,
+   "local_y": -43.31,
+   "lat": 49.395808333360776,
+   "lon": 15.591279594942797,
+   "elevation_dmr5g_m": 521.167,
+   "elevation_dmr4g_m": 521.139
+  },
+  {
+   "s_m": 15.0,
+   "d_m": 5,
+   "local_x": 39.44,
+   "local_y": -44.89,
+   "lat": 49.39579405819442,
+   "lon": 15.591244382035892,
+   "elevation_dmr5g_m": 521.11,
+   "elevation_dmr4g_m": 521.139
+  },
+  {
+   "s_m": 15.0,
+   "d_m": 10,
+   "local_x": 35.19,
+   "local_y": -47.52,
+   "lat": 49.395770266250494,
+   "lon": 15.591185693857721,
+   "elevation_dmr5g_m": 520.732,
+   "elevation_dmr4g_m": 520.942
+  },
+  {
+   "s_m": 17.5,
+   "d_m": 0,
+   "local_x": 45.01,
+   "local_y": -44.38,
+   "lat": 49.395798623438274,
+   "lon": 15.591321226031742,
+   "elevation_dmr5g_m": 521.227,
+   "elevation_dmr4g_m": 521.27
+  },
+  {
+   "s_m": 17.5,
+   "d_m": 2,
+   "local_x": 43.31,
+   "local_y": -45.43,
+   "lat": 49.3957891066607,
+   "lon": 15.591297750760473,
+   "elevation_dmr5g_m": 521.114,
+   "elevation_dmr4g_m": 521.27
+  },
+  {
+   "s_m": 17.5,
+   "d_m": 5,
+   "local_x": 40.76,
+   "local_y": -47.01,
+   "lat": 49.39577483149434,
+   "lon": 15.59126253785357,
+   "elevation_dmr5g_m": 520.914,
+   "elevation_dmr4g_m": 521.139
+  },
+  {
+   "s_m": 17.5,
+   "d_m": 10,
+   "local_x": 36.5,
+   "local_y": -49.64,
+   "lat": 49.39575103955042,
+   "lon": 15.591203849675397,
+   "elevation_dmr5g_m": 520.78,
+   "elevation_dmr4g_m": 520.816
+  },
+  {
+   "s_m": 20.0,
+   "d_m": 0,
+   "local_x": 46.32,
+   "local_y": -46.51,
+   "lat": 49.3957793967382,
+   "lon": 15.59133938184942,
+   "elevation_dmr5g_m": 521.194,
+   "elevation_dmr4g_m": 521.179
+  },
+  {
+   "s_m": 20.0,
+   "d_m": 2,
+   "local_x": 44.62,
+   "local_y": -47.56,
+   "lat": 49.39576987996063,
+   "lon": 15.59131590657815,
+   "elevation_dmr5g_m": 521.017,
+   "elevation_dmr4g_m": 521.179
+  },
+  {
+   "s_m": 20.0,
+   "d_m": 5,
+   "local_x": 42.07,
+   "local_y": -49.14,
+   "lat": 49.395755604794275,
+   "lon": 15.591280693671246,
+   "elevation_dmr5g_m": 520.864,
+   "elevation_dmr4g_m": 520.984
+  },
+  {
+   "s_m": 20.0,
+   "d_m": 10,
+   "local_x": 37.82,
+   "local_y": -51.77,
+   "lat": 49.39573181285035,
+   "lon": 15.591222005493075,
+   "elevation_dmr5g_m": 520.712,
+   "elevation_dmr4g_m": 520.816
+  },
+  {
+   "s_m": 22.5,
+   "d_m": 0,
+   "local_x": 47.64,
+   "local_y": -48.63,
+   "lat": 49.39576017003812,
+   "lon": 15.591357537667095,
+   "elevation_dmr5g_m": 521.164,
+   "elevation_dmr4g_m": 521.179
+  },
+  {
+   "s_m": 22.5,
+   "d_m": 2,
+   "local_x": 45.94,
+   "local_y": -49.69,
+   "lat": 49.395750653260556,
+   "lon": 15.591334062395827,
+   "elevation_dmr5g_m": 521.087,
+   "elevation_dmr4g_m": 521.179
+  },
+  {
+   "s_m": 22.5,
+   "d_m": 5,
+   "local_x": 43.39,
+   "local_y": -51.26,
+   "lat": 49.3957363780942,
+   "lon": 15.591298849488924,
+   "elevation_dmr5g_m": 520.798,
+   "elevation_dmr4g_m": 520.984
+  },
+  {
+   "s_m": 22.5,
+   "d_m": 10,
+   "local_x": 39.13,
+   "local_y": -53.9,
+   "lat": 49.395712586150275,
+   "lon": 15.59124016131075,
+   "elevation_dmr5g_m": 520.665,
+   "elevation_dmr4g_m": 520.723
+  },
+  {
+   "s_m": 25.0,
+   "d_m": 0,
+   "local_x": 48.95,
+   "local_y": -50.76,
+   "lat": 49.395740943338055,
+   "lon": 15.591375693484771,
+   "elevation_dmr5g_m": 521.128,
+   "elevation_dmr4g_m": 521.18
+  },
+  {
+   "s_m": 25.0,
+   "d_m": 2,
+   "local_x": 47.25,
+   "local_y": -51.81,
+   "lat": 49.39573142656048,
+   "lon": 15.591352218213503,
+   "elevation_dmr5g_m": 521.0,
+   "elevation_dmr4g_m": 521.026
+  },
+  {
+   "s_m": 25.0,
+   "d_m": 5,
+   "local_x": 44.7,
+   "local_y": -53.39,
+   "lat": 49.39571715139413,
+   "lon": 15.5913170053066,
+   "elevation_dmr5g_m": 520.883,
+   "elevation_dmr4g_m": 521.026
+  },
+  {
+   "s_m": 25.0,
+   "d_m": 10,
+   "local_x": 40.45,
+   "local_y": -56.02,
+   "lat": 49.395693359450206,
+   "lon": 15.591258317128426,
+   "elevation_dmr5g_m": 520.66,
+   "elevation_dmr4g_m": 520.723
+  },
+  {
+   "s_m": 27.5,
+   "d_m": 0,
+   "local_x": 50.27,
+   "local_y": -52.89,
+   "lat": 49.39572171663798,
+   "lon": 15.591393849302449,
+   "elevation_dmr5g_m": 521.099,
+   "elevation_dmr4g_m": 521.085
+  },
+  {
+   "s_m": 27.5,
+   "d_m": 2,
+   "local_x": 48.57,
+   "local_y": -53.94,
+   "lat": 49.39571219986041,
+   "lon": 15.591370374031179,
+   "elevation_dmr5g_m": 521.15,
+   "elevation_dmr4g_m": 521.026
+  },
+  {
+   "s_m": 27.5,
+   "d_m": 5,
+   "local_x": 46.02,
+   "local_y": -55.52,
+   "lat": 49.395697924694055,
+   "lon": 15.591335161124276,
+   "elevation_dmr5g_m": 520.692,
+   "elevation_dmr4g_m": 521.026
+  },
+  {
+   "s_m": 27.5,
+   "d_m": 10,
+   "local_x": 41.77,
+   "local_y": -58.15,
+   "lat": 49.39567413275013,
+   "lon": 15.591276472946104,
+   "elevation_dmr5g_m": 520.59,
+   "elevation_dmr4g_m": 520.598
+  },
+  {
+   "s_m": 30.0,
+   "d_m": 0,
+   "local_x": 51.58,
+   "local_y": -55.01,
+   "lat": 49.39570248993791,
+   "lon": 15.591412005120125,
+   "elevation_dmr5g_m": 520.982,
+   "elevation_dmr4g_m": 521.085
+  },
+  {
+   "s_m": 30.0,
+   "d_m": 2,
+   "local_x": 49.88,
+   "local_y": -56.06,
+   "lat": 49.39569297316034,
+   "lon": 15.591388529848857,
+   "elevation_dmr5g_m": 520.921,
+   "elevation_dmr4g_m": 520.978
+  },
+  {
+   "s_m": 30.0,
+   "d_m": 5,
+   "local_x": 47.33,
+   "local_y": -57.64,
+   "lat": 49.395678697993986,
+   "lon": 15.591353316941953,
+   "elevation_dmr5g_m": 520.84,
+   "elevation_dmr4g_m": 520.795
+  },
+  {
+   "s_m": 30.0,
+   "d_m": 10,
+   "local_x": 43.08,
+   "local_y": -60.27,
+   "lat": 49.39565490605006,
+   "lon": 15.59129462876378,
+   "elevation_dmr5g_m": 520.521,
+   "elevation_dmr4g_m": 520.598
+  },
+  {
+   "s_m": 32.5,
+   "d_m": 0,
+   "local_x": 52.9,
+   "local_y": -57.14,
+   "lat": 49.395683263237835,
+   "lon": 15.5914301609378,
+   "elevation_dmr5g_m": 521.08,
+   "elevation_dmr4g_m": 520.978
+  },
+  {
+   "s_m": 32.5,
+   "d_m": 2,
+   "local_x": 51.2,
+   "local_y": -58.19,
+   "lat": 49.39567374646027,
+   "lon": 15.591406685666533,
+   "elevation_dmr5g_m": 520.97,
+   "elevation_dmr4g_m": 520.978
+  },
+  {
+   "s_m": 32.5,
+   "d_m": 5,
+   "local_x": 48.65,
+   "local_y": -59.77,
+   "lat": 49.39565947129391,
+   "lon": 15.59137147275963,
+   "elevation_dmr5g_m": 520.646,
+   "elevation_dmr4g_m": 520.795
+  },
+  {
+   "s_m": 32.5,
+   "d_m": 10,
+   "local_x": 44.4,
+   "local_y": -62.4,
+   "lat": 49.395635679349986,
+   "lon": 15.591312784581458,
+   "elevation_dmr5g_m": 520.493,
+   "elevation_dmr4g_m": 520.444
+  },
+  {
+   "s_m": 35.0,
+   "d_m": 0,
+   "local_x": 54.22,
+   "local_y": -59.26,
+   "lat": 49.39566403653777,
+   "lon": 15.591448316755478,
+   "elevation_dmr5g_m": 520.92,
+   "elevation_dmr4g_m": 520.978
+  },
+  {
+   "s_m": 35.0,
+   "d_m": 2,
+   "local_x": 52.51,
+   "local_y": -60.32,
+   "lat": 49.39565451976019,
+   "lon": 15.591424841484208,
+   "elevation_dmr5g_m": 520.861,
+   "elevation_dmr4g_m": 520.978
+  },
+  {
+   "s_m": 35.0,
+   "d_m": 5,
+   "local_x": 49.96,
+   "local_y": -61.89,
+   "lat": 49.39564024459384,
+   "lon": 15.591389628577305,
+   "elevation_dmr5g_m": 520.72,
+   "elevation_dmr4g_m": 520.569
+  },
+  {
+   "s_m": 35.0,
+   "d_m": 10,
+   "local_x": 45.71,
+   "local_y": -64.53,
+   "lat": 49.39561645264992,
+   "lon": 15.591330940399134,
+   "elevation_dmr5g_m": 520.485,
+   "elevation_dmr4g_m": 520.569
+  },
+  {
+   "s_m": 37.5,
+   "d_m": 0,
+   "local_x": 55.53,
+   "local_y": -61.39,
+   "lat": 49.39564480983769,
+   "lon": 15.591466472573154,
+   "elevation_dmr5g_m": 520.901,
+   "elevation_dmr4g_m": 520.984
+  },
+  {
+   "s_m": 37.5,
+   "d_m": 2,
+   "local_x": 53.83,
+   "local_y": -62.44,
+   "lat": 49.395635293060124,
+   "lon": 15.591442997301886,
+   "elevation_dmr5g_m": 520.84,
+   "elevation_dmr4g_m": 520.837
+  },
+  {
+   "s_m": 37.5,
+   "d_m": 5,
+   "local_x": 51.28,
+   "local_y": -64.02,
+   "lat": 49.39562101789377,
+   "lon": 15.591407784394983,
+   "elevation_dmr5g_m": 520.66,
+   "elevation_dmr4g_m": 520.837
+  },
+  {
+   "s_m": 37.5,
+   "d_m": 10,
+   "local_x": 47.03,
+   "local_y": -66.65,
+   "lat": 49.39559722594984,
+   "lon": 15.59134909621681,
+   "elevation_dmr5g_m": 520.353,
+   "elevation_dmr4g_m": 520.448
+  },
+  {
+   "s_m": 40.0,
+   "d_m": 0,
+   "local_x": 56.85,
+   "local_y": -63.52,
+   "lat": 49.39562558313762,
+   "lon": 15.591484628390832,
+   "elevation_dmr5g_m": 520.805,
+   "elevation_dmr4g_m": 520.984
+  },
+  {
+   "s_m": 40.0,
+   "d_m": 2,
+   "local_x": 55.15,
+   "local_y": -64.57,
+   "lat": 49.39561606636005,
+   "lon": 15.591461153119562,
+   "elevation_dmr5g_m": 520.765,
+   "elevation_dmr4g_m": 520.837
+  },
+  {
+   "s_m": 40.0,
+   "d_m": 5,
+   "local_x": 52.59,
+   "local_y": -66.15,
+   "lat": 49.3956017911937,
+   "lon": 15.591425940212659,
+   "elevation_dmr5g_m": 520.571,
+   "elevation_dmr4g_m": 520.663
+  },
+  {
+   "s_m": 40.0,
+   "d_m": 10,
+   "local_x": 48.34,
+   "local_y": -68.78,
+   "lat": 49.39557799924977,
+   "lon": 15.591367252034487,
+   "elevation_dmr5g_m": 520.35,
+   "elevation_dmr4g_m": 520.448
+  },
+  {
+   "s_m": 42.5,
+   "d_m": 0,
+   "local_x": 58.16,
+   "local_y": -65.64,
+   "lat": 49.39560635643755,
+   "lon": 15.591502784208508,
+   "elevation_dmr5g_m": 520.955,
+   "elevation_dmr4g_m": 520.925
+  },
+  {
+   "s_m": 42.5,
+   "d_m": 2,
+   "local_x": 56.46,
+   "local_y": -66.69,
+   "lat": 49.39559683965998,
+   "lon": 15.591479308937238,
+   "elevation_dmr5g_m": 520.725,
+   "elevation_dmr4g_m": 520.925
+  },
+  {
+   "s_m": 42.5,
+   "d_m": 5,
+   "local_x": 53.91,
+   "local_y": -68.27,
+   "lat": 49.39558256449362,
+   "lon": 15.591444096030335,
+   "elevation_dmr5g_m": 520.67,
+   "elevation_dmr4g_m": 520.663
+  },
+  {
+   "s_m": 42.5,
+   "d_m": 10,
+   "local_x": 49.66,
+   "local_y": -70.9,
+   "lat": 49.3955587725497,
+   "lon": 15.591385407852163,
+   "elevation_dmr5g_m": 520.249,
+   "elevation_dmr4g_m": 520.448
+  },
+  {
+   "s_m": 45.0,
+   "d_m": 0,
+   "local_x": 59.48,
+   "local_y": -67.77,
+   "lat": 49.39558712973748,
+   "lon": 15.591520940026184,
+   "elevation_dmr5g_m": 521.03,
+   "elevation_dmr4g_m": 520.925
+  },
+  {
+   "s_m": 45.0,
+   "d_m": 2,
+   "local_x": 57.78,
+   "local_y": -68.82,
+   "lat": 49.395577612959904,
+   "lon": 15.591497464754916,
+   "elevation_dmr5g_m": 520.658,
+   "elevation_dmr4g_m": 520.925
+  },
+  {
+   "s_m": 45.0,
+   "d_m": 5,
+   "local_x": 55.22,
+   "local_y": -70.4,
+   "lat": 49.39556333779355,
+   "lon": 15.591462251848013,
+   "elevation_dmr5g_m": 520.48,
+   "elevation_dmr4g_m": 520.405
+  },
+  {
+   "s_m": 45.0,
+   "d_m": 10,
+   "local_x": 50.97,
+   "local_y": -73.03,
+   "lat": 49.39553954584962,
+   "lon": 15.59140356366984,
+   "elevation_dmr5g_m": 520.23,
+   "elevation_dmr4g_m": 520.261
+  },
+  {
+   "s_m": 47.5,
+   "d_m": 0,
+   "local_x": 60.79,
+   "local_y": -69.89,
+   "lat": 49.3955679030374,
+   "lon": 15.591539095843862,
+   "elevation_dmr5g_m": 520.64,
+   "elevation_dmr4g_m": 520.631
+  },
+  {
+   "s_m": 47.5,
+   "d_m": 2,
+   "local_x": 59.09,
+   "local_y": -70.95,
+   "lat": 49.395558386259836,
+   "lon": 15.591515620572592,
+   "elevation_dmr5g_m": 520.64,
+   "elevation_dmr4g_m": 520.631
+  },
+  {
+   "s_m": 47.5,
+   "d_m": 5,
+   "local_x": 56.54,
+   "local_y": -72.52,
+   "lat": 49.39554411109348,
+   "lon": 15.591480407665689,
+   "elevation_dmr5g_m": 520.414,
+   "elevation_dmr4g_m": 520.631
+  },
+  {
+   "s_m": 47.5,
+   "d_m": 10,
+   "local_x": 52.29,
+   "local_y": -75.16,
+   "lat": 49.395520319149554,
+   "lon": 15.591421719487517,
+   "elevation_dmr5g_m": 520.163,
+   "elevation_dmr4g_m": 520.405
+  },
+  {
+   "s_m": 50.0,
+   "d_m": 0,
+   "local_x": 62.11,
+   "local_y": -72.02,
+   "lat": 49.39554867633733,
+   "lon": 15.591557251661538,
+   "elevation_dmr5g_m": 520.584,
+   "elevation_dmr4g_m": 520.62
+  },
+  {
+   "s_m": 50.0,
+   "d_m": 2,
+   "local_x": 60.41,
+   "local_y": -73.07,
+   "lat": 49.39553915955976,
+   "lon": 15.59153377639027,
+   "elevation_dmr5g_m": 520.511,
+   "elevation_dmr4g_m": 520.631
+  },
+  {
+   "s_m": 50.0,
+   "d_m": 5,
+   "local_x": 57.86,
+   "local_y": -74.65,
+   "lat": 49.3955248843934,
+   "lon": 15.591498563483364,
+   "elevation_dmr5g_m": 520.316,
+   "elevation_dmr4g_m": 520.631
+  },
+  {
+   "s_m": 50.0,
+   "d_m": 10,
+   "local_x": 53.6,
+   "local_y": -77.28,
+   "lat": 49.39550109244948,
+   "lon": 15.591439875305193,
+   "elevation_dmr5g_m": 520.157,
+   "elevation_dmr4g_m": 520.199
+  },
+  {
+   "s_m": 51.5,
+   "d_m": 0,
+   "local_x": 62.9,
+   "local_y": -73.3,
+   "lat": 49.39553714031729,
+   "lon": 15.591568145152143,
+   "elevation_dmr5g_m": 520.62,
+   "elevation_dmr4g_m": 520.62
+  }
+ ],
+ "limitations": "DMR 5G is a bare-earth model: kerbs/steps (<0.15 m) not resolved; no cobble-level relief. Building floor-level entrance steps must come from photos."
+}

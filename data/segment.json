@@ -1,0 +1,1928 @@
+{
+ "name": "Masarykovo náměstí, Jihlava – east-side row č.o.2–6 (č.p. 96, 95, 92, 91, 90), 51.5 m",
+ "generated": "2026-12-13",
+ "sources": [
+  "OpenStreetMap contributors (ODbL) via Overpass mirror maps.mail.ru; address points originate from CUZK RUIAN",
+  "CUZK DMR 5G / DMR 4G / DMP 1G (open data, LiDAR)",
+  "Wikimedia Commons photos (see photos/licenses.json)",
+  "Open-Topo-Data EU-DEM 25 m (cross-check only)"
+ ],
+ "coordinate_frame": {
+  "origin_wgs84": {
+   "lat": 49.395933210338775,
+   "lon": 15.591194135308006,
+   "elevation_m": 521.592
+  },
+  "origin_description": "north end of č.o.2 facade (front-left corner, adjacent to Radnice č.o.1)",
+  "axes": "X/s = along the facade line towards SSE (bearing 148.3 deg), Y/d = outward from the facade into the street/square (WSW, bearing 58.3), Z up. Footprint Y values are negative (behind the facade line).",
+  "frontal_view_bearing_deg": 58.3,
+  "conversion": "local ENU of origin: east = s*0.5262 + d*-0.8504, north = s*-0.8504 + d*-0.5262"
+ },
+ "segment": {
+  "addresses": "Masarykovo náměstí 2, 3, 4, 5, 6 (č.p. 96, 95, 92, 91, 90)",
+  "length_m": 51.5,
+  "start_s_m": 0.0,
+  "end_s_m": 51.5,
+  "bounding_box_wgs84": {
+   "south": 49.3955369,
+   "north": 49.3960601,
+   "west": 15.5911946,
+   "east": 15.5919744
+  },
+  "anchors": "Radnice (č.o.1) directly north of s=0 and č.o.7 (corner, U Mincovny) directly south of s=51.5 are included as reference buildings"
+ },
+ "street": {
+  "road": {
+   "osm_way": 173249069,
+   "highway": "residential (Masarykovo náměstí)",
+   "surface": "sett (cobbles/granite setts)",
+   "maxspeed_kmh": 30,
+   "trolley_wire": true,
+   "centreline_offset_from_facade_m": "~11.8-14 (OSM centreline at d=+12..+14; 2-lane road with bus/trolleybus, width NOT tagged in OSM)",
+   "estimated_carriageway_width_m": "about 6-7 (ESTIMATE from OSM centreline + photos; to be verified)"
+  },
+  "sidewalk": {
+   "osm_way": 506176535,
+   "surface": "sett (light grey setts)",
+   "centreline_offset_from_facade_m": "1-2",
+   "estimated_width_m": "about 4.5 (OSM lamps at d=4.6/4.8 m and trees at d=4.5-4.8 m sit on the pavement outer edge; ESTIMATE, verify by measurement)"
+  },
+  "far_side": "second footway (osm 506174941, lit, sett) at d~17-19 m, i.e. paved square area beyond the road",
+  "slope": {
+   "along_facade_percent": -1.82,
+   "fall_over_segment_m": 0.94,
+   "fall_per_50m_m": 0.91,
+   "cross_slope_to_road_percent": -5.4,
+   "source": "elevation.json"
+  }
+ },
+ "buildings": [
+  {
+   "osm_house_number": 1,
+   "address": "Masarykovo náměstí 1 (č.p. 97) – Radnice / Magistrát města Jihlavy",
+   "role_in_segment": "NORTH ANCHOR – adjoining the segment, NOT part of the 51.5 m stretch",
+   "osm_way_id": 40692336,
+   "ruian_building_ref": "12263532",
+   "osm_tags": {
+    "building": "civic",
+    "building:levels": "5",
+    "building:ruian:type": "5",
+    "ref:ruian:building": "12263532",
+    "source": "cuzk:ruian"
+   },
+   "footprint_local_m": [
+    [
+     -29.84,
+     -1.01
+    ],
+    [
+     -35.17,
+     -1.37
+    ],
+    [
+     -33.05,
+     -20.14
+    ],
+    [
+     -30.55,
+     -20.42
+    ],
+    [
+     -29.48,
+     -20.55
+    ],
+    [
+     -29.25,
+     -24.07
+    ],
+    [
+     -30.27,
+     -24.14
+    ],
+    [
+     -30.29,
+     -26.82
+    ],
+    [
+     -29.64,
+     -39.06
+    ],
+    [
+     -19.19,
+     -38.73
+    ],
+    [
+     -19.41,
+     -21.01
+    ],
+    [
+     -13.33,
+     -21.44
+    ],
+    [
+     -13.39,
+     -26.04
+    ],
+    [
+     -10.44,
+     -25.99
+    ],
+    [
+     -10.38,
+     -27.81
+    ],
+    [
+     -9.95,
+     -27.79
+    ],
+    [
+     -9.62,
+     -33.11
+    ],
+    [
+     -11.11,
+     -33.2
+    ],
+    [
+     -10.76,
+     -36.98
+    ],
+    [
+     -10.15,
+     -37.58
+    ],
+    [
+     -3.97,
+     -37.55
+    ],
+    [
+     -3.43,
+     -37.01
+    ],
+    [
+     -3.32,
+     -35.97
+    ],
+    [
+     -0.32,
+     -36.17
+    ],
+    [
+     0.06,
+     -26.5
+    ],
+    [
+     0.05,
+     -0.01
+    ],
+    [
+     -2.57,
+     0.08
+    ],
+    [
+     -3.06,
+     0.3
+    ],
+    [
+     -3.21,
+     -0.09
+    ],
+    [
+     -5.98,
+     -0.07
+    ],
+    [
+     -6.13,
+     0.3
+    ],
+    [
+     -6.57,
+     0.01
+    ],
+    [
+     -15.7,
+     -0.29
+    ],
+    [
+     -15.7,
+     0.02
+    ],
+    [
+     -16.19,
+     0.1
+    ],
+    [
+     -16.32,
+     -0.27
+    ],
+    [
+     -19.21,
+     -0.45
+    ],
+    [
+     -19.42,
+     -0.1
+    ],
+    [
+     -19.88,
+     -0.43
+    ],
+    [
+     -25.89,
+     -0.64
+    ],
+    [
+     -26.38,
+     -0.32
+    ],
+    [
+     -26.43,
+     -0.88
+    ],
+    [
+     -29.29,
+     -1.09
+    ],
+    [
+     -29.43,
+     -0.75
+    ]
+   ],
+   "footprint_wgs84": [
+    [
+     49.3961675,
+     15.5909893
+    ],
+    [
+     49.3962102,
+     15.5909548
+    ],
+    [
+     49.3962832,
+     15.5911905
+    ],
+    [
+     49.3962653,
+     15.591212
+    ],
+    [
+     49.3962577,
+     15.5912212
+    ],
+    [
+     49.3962727,
+     15.5912643
+    ],
+    [
+     49.3962809,
+     15.5912577
+    ],
+    [
+     49.3962938,
+     15.591289
+    ],
+    [
+     49.396347,
+     15.5914373
+    ],
+    [
+     49.3962651,
+     15.5915093
+    ],
+    [
+     49.3961825,
+     15.5912998
+    ],
+    [
+     49.3961378,
+     15.591349
+    ],
+    [
+     49.3961601,
+     15.5914026
+    ],
+    [
+     49.3961372,
+     15.5914234
+    ],
+    [
+     49.3961454,
+     15.5914452
+    ],
+    [
+     49.396142,
+     15.5914481
+    ],
+    [
+     49.3961647,
+     15.5915129
+    ],
+    [
+     49.3961766,
+     15.5915031
+    ],
+    [
+     49.3961919,
+     15.5915501
+    ],
+    [
+     49.3961901,
+     15.5915615
+    ],
+    [
+     49.3961424,
+     15.5916061
+    ],
+    [
+     49.3961357,
+     15.5916037
+    ],
+    [
+     49.3961299,
+     15.5915922
+    ],
+    [
+     49.3961078,
+     15.5916164
+    ],
+    [
+     49.3960588,
+     15.5915056
+    ],
+    [
+     49.3959329,
+     15.5911946
+    ],
+    [
+     49.3959526,
+     15.5911746
+    ],
+    [
+     49.3959553,
+     15.5911684
+    ],
+    [
+     49.3959583,
+     15.5911719
+    ],
+    [
+     49.3959795,
+     15.5911515
+    ],
+    [
+     49.3959789,
+     15.5911461
+    ],
+    [
+     49.3959837,
+     15.5911463
+    ],
+    [
+     49.3960553,
+     15.5910835
+    ],
+    [
+     49.3960539,
+     15.5910799
+    ],
+    [
+     49.3960573,
+     15.5910754
+    ],
+    [
+     49.39606,
+     15.5910788
+    ],
+    [
+     49.3960831,
+     15.5910599
+    ],
+    [
+     49.396083,
+     15.5910543
+    ],
+    [
+     49.3960881,
+     15.5910548
+    ],
+    [
+     49.3961354,
+     15.5910136
+    ],
+    [
+     49.3961376,
+     15.5910063
+    ],
+    [
+     49.3961407,
+     15.5910125
+    ],
+    [
+     49.3961636,
+     15.5909942
+    ],
+    [
+     49.3961631,
+     15.5909893
+    ]
+   ],
+   "facade_start_s_m": -29.43,
+   "facade_end_s_m": 0.05,
+   "facade_width_m": 29.5,
+   "depth_m": 39.4,
+   "front_line_y_m": 0.3,
+   "floors": {
+    "osm_building_levels": "5",
+    "count_from_photos": "ground + 2 upper floors under a large gable roof (OSM says building:levels=5 incl. roof storeys)"
+   },
+   "height_m": {
+    "ridge_or_roof_top_above_ground_lidar_max": 25.9,
+    "front_zone_roof_height_lidar_median": 17.4,
+    "estimate_note": "LiDAR (CUZK DMP1G-DMR5G) surface height above bare ground; eave height approx = front_zone value minus roof slope, not separately measured",
+    "source": "CUZK DMP1G minus DMR5G, 118 grid samples (3 m grid) inside OSM footprint"
+   },
+   "roof": "steep hip/gable roof, orange-red clay tiles, row of small dormers, central red clock tower with spire",
+   "facade_color": "cream/pale-yellow plaster with red-painted ornamental stucco panels and window pediments; red-brown ground-floor portal surrounds",
+   "ground_floor": "two arched dark-wood portals with carved stone-and-red-stucco surrounds; shuttered/barred small windows; plaques on wall; magistrate (OSM amenity=townhall)",
+   "matched_photos": [
+    "house_01_radnice_front.jpg",
+    "house_01_radnice_front_2.jpg",
+    "street_view_radnice_and_row_1.jpg",
+    "street_view_radnice_and_row_2.jpg",
+    "street_view_radnice_bus.jpg",
+    "street_view_row_south_oblique.jpg"
+   ],
+   "photo_gap": false
+  },
+  {
+   "osm_house_number": 2,
+   "address": "Masarykovo náměstí 2 (č.p. 96)",
+   "role_in_segment": "IN SEGMENT (1st house)",
+   "osm_way_id": 40692335,
+   "ruian_building_ref": "12263524",
+   "osm_tags": {
+    "building": "residential",
+    "building:ruian:type": "3",
+    "ref:ruian:building": "12263524",
+    "source": "cuzk:ruian"
+   },
+   "footprint_local_m": [
+    [
+     0.06,
+     -26.5
+    ],
+    [
+     9.55,
+     -26.43
+    ],
+    [
+     9.5,
+     -24.14
+    ],
+    [
+     9.1,
+     0.0
+    ],
+    [
+     0.05,
+     -0.01
+    ]
+   ],
+   "footprint_wgs84": [
+    [
+     49.3960588,
+     15.5915056
+    ],
+    [
+     49.3959855,
+     15.5915737
+    ],
+    [
+     49.395975,
+     15.5915465
+    ],
+    [
+     49.3958632,
+     15.5912602
+    ],
+    [
+     49.3959329,
+     15.5911946
+    ]
+   ],
+   "facade_start_s_m": 0.05,
+   "facade_end_s_m": 9.1,
+   "facade_width_m": 9.0,
+   "depth_m": 26.5,
+   "front_line_y_m": 0.0,
+   "floors": {
+    "osm_building_levels": null,
+    "count_from_photos": "ground + 3 upper floors (4 storeys), 3 window axes; OSM: no building:levels tag"
+   },
+   "height_m": {
+    "ridge_or_roof_top_above_ground_lidar_max": 21.3,
+    "front_zone_roof_height_lidar_median": 17.2,
+    "estimate_note": "LiDAR (CUZK DMP1G-DMR5G) surface height above bare ground; eave height approx = front_zone value minus roof slope, not separately measured",
+    "source": "CUZK DMP1G minus DMR5G, 27 grid samples (3 m grid) inside OSM footprint"
+   },
+   "roof": "NOT visible in any open photo (eaves line only); roof type/colour unknown",
+   "facade_color": "pale sage/olive green plaster, white/light-grey plaster window surrounds with cornices, grey stone plinth",
+   "ground_floor": "ground floor: left two rectangular windows with stone sills, right a dark brown wooden carriage/garage double door; stone-grey plinth; one street lamp and a bus-stop sign stand directly in front (OSM street_lamp at local ~(4,5)).",
+   "matched_photos": [
+    "house_02_96_front.jpg",
+    "street_view_row_south_oblique.jpg",
+    "house_01_radnice_front_2.jpg"
+   ],
+   "photo_gap": false
+  },
+  {
+   "osm_house_number": 3,
+   "address": "Masarykovo náměstí 3 (č.p. 95) – OSM: pub „Pod Radnicí“, Penzion Willa (guest house); Rolling Stones pub node nearby",
+   "role_in_segment": "IN SEGMENT",
+   "osm_way_id": 40692338,
+   "ruian_building_ref": "12263516",
+   "osm_tags": {
+    "building": "residential",
+    "building:levels": "3",
+    "building:ruian:type": "3",
+    "ref:ruian:building": "12263516",
+    "source": "cuzk:ruian"
+   },
+   "footprint_local_m": [
+    [
+     9.5,
+     -24.14
+    ],
+    [
+     12.03,
+     -24.3
+    ],
+    [
+     11.06,
+     -44.55
+    ],
+    [
+     17.26,
+     -44.88
+    ],
+    [
+     17.3,
+     -43.52
+    ],
+    [
+     18.4,
+     0.15
+    ],
+    [
+     9.1,
+     0.0
+    ]
+   ],
+   "footprint_wgs84": [
+    [
+     49.395975,
+     15.5915465
+    ],
+    [
+     49.3959563,
+     15.5915667
+    ],
+    [
+     49.3960601,
+     15.5917974
+    ],
+    [
+     49.396014,
+     15.5918463
+    ],
+    [
+     49.3960072,
+     15.5918306
+    ],
+    [
+     49.395791,
+     15.591326
+    ],
+    [
+     49.3958632,
+     15.5912602
+    ]
+   ],
+   "facade_start_s_m": 9.1,
+   "facade_end_s_m": 18.4,
+   "facade_width_m": 9.3,
+   "depth_m": 45.0,
+   "front_line_y_m": 0.15,
+   "floors": {
+    "osm_building_levels": "3",
+    "count_from_photos": "about 4 storeys visible from the side; OSM levels=3"
+   },
+   "height_m": {
+    "ridge_or_roof_top_above_ground_lidar_max": 19.2,
+    "front_zone_roof_height_lidar_median": 16.3,
+    "estimate_note": "LiDAR (CUZK DMP1G-DMR5G) surface height above bare ground; eave height approx = front_zone value minus roof slope, not separately measured",
+    "source": "CUZK DMP1G minus DMR5G, 38 grid samples (3 m grid) inside OSM footprint"
+   },
+   "roof": "not visible",
+   "facade_color": "pale pink/lilac plaster (seen only at the edge of house_02 and house_04 photos and in the oblique row photo)",
+   "ground_floor": "NOT documented in a frontal photo – no open photo of the ground floor found",
+   "matched_photos": [
+    "street_view_row_south_oblique.jpg"
+   ],
+   "photo_gap": true
+  },
+  {
+   "osm_house_number": 4,
+   "address": "Masarykovo náměstí 4 (č.p. 92)",
+   "role_in_segment": "IN SEGMENT",
+   "osm_way_id": 40692339,
+   "ruian_building_ref": "12263486",
+   "osm_tags": {
+    "building": "residential",
+    "building:flats": "4",
+    "building:levels": "4",
+    "building:ruian:type": "3",
+    "ref:ruian:building": "12263486",
+    "source": "cuzk:ruian"
+   },
+   "footprint_local_m": [
+    [
+     26.68,
+     0.29
+    ],
+    [
+     18.4,
+     0.15
+    ],
+    [
+     17.3,
+     -43.52
+    ],
+    [
+     23.68,
+     -43.73
+    ],
+    [
+     30.06,
+     -43.93
+    ],
+    [
+     28.99,
+     -28.42
+    ],
+    [
+     27.65,
+     -28.46
+    ],
+    [
+     27.67,
+     -29.26
+    ],
+    [
+     25.86,
+     -29.31
+    ],
+    [
+     25.82,
+     -28.91
+    ],
+    [
+     25.62,
+     -28.94
+    ],
+    [
+     25.38,
+     -26.98
+    ],
+    [
+     25.58,
+     -26.95
+    ],
+    [
+     25.53,
+     -26.48
+    ],
+    [
+     25.33,
+     -26.5
+    ],
+    [
+     25.08,
+     -24.39
+    ],
+    [
+     25.27,
+     -24.36
+    ],
+    [
+     25.19,
+     -23.69
+    ],
+    [
+     24.99,
+     -23.71
+    ],
+    [
+     24.73,
+     -21.52
+    ],
+    [
+     25.73,
+     -21.49
+    ],
+    [
+     25.66,
+     -20.38
+    ],
+    [
+     22.94,
+     -20.46
+    ],
+    [
+     22.44,
+     -16.32
+    ],
+    [
+     27.13,
+     -16.89
+    ]
+   ],
+   "footprint_wgs84": [
+    [
+     49.3957267,
+     15.5913845
+    ],
+    [
+     49.395791,
+     15.591326
+    ],
+    [
+     49.3960072,
+     15.5918306
+    ],
+    [
+     49.3959592,
+     15.5918794
+    ],
+    [
+     49.3959111,
+     15.5919281
+    ],
+    [
+     49.3958455,
+     15.5917382
+    ],
+    [
+     49.395856,
+     15.591729
+    ],
+    [
+     49.3958596,
+     15.5917385
+    ],
+    [
+     49.3958738,
+     15.591726
+    ],
+    [
+     49.3958722,
+     15.591721
+    ],
+    [
+     49.3958739,
+     15.5917199
+    ],
+    [
+     49.3958664,
+     15.5916952
+    ],
+    [
+     49.3958647,
+     15.5916963
+    ],
+    [
+     49.3958629,
+     15.5916903
+    ],
+    [
+     49.3958645,
+     15.5916891
+    ],
+    [
+     49.3958564,
+     15.5916625
+    ],
+    [
+     49.3958548,
+     15.5916636
+    ],
+    [
+     49.3958522,
+     15.5916551
+    ],
+    [
+     49.3958538,
+     15.5916539
+    ],
+    [
+     49.3958454,
+     15.5916264
+    ],
+    [
+     49.3958376,
+     15.5916332
+    ],
+    [
+     49.3958328,
+     15.5916197
+    ],
+    [
+     49.3958542,
+     15.5916009
+    ],
+    [
+     49.3958383,
+     15.5915487
+    ],
+    [
+     49.3958049,
+     15.5915894
+    ]
+   ],
+   "facade_start_s_m": 18.4,
+   "facade_end_s_m": 26.68,
+   "facade_width_m": 8.3,
+   "depth_m": 44.2,
+   "front_line_y_m": 0.29,
+   "floors": {
+    "osm_building_levels": "4",
+    "count_from_photos": "ground + 3 upper floors (OSM levels=4, flats=4); 3 window axes; first-floor stone oriel (arkýř) on carved corbels in centre axis"
+   },
+   "height_m": {
+    "ridge_or_roof_top_above_ground_lidar_max": 18.8,
+    "front_zone_roof_height_lidar_median": 15.8,
+    "estimate_note": "LiDAR (CUZK DMP1G-DMR5G) surface height above bare ground; eave height approx = front_zone value minus roof slope, not separately measured",
+    "source": "CUZK DMP1G minus DMR5G, 46 grid samples (3 m grid) inside OSM footprint"
+   },
+   "roof": "roof edge with red-brown cornice/tile line visible; hipped/gable tile roof (colour red-brown, from photo edge only)",
+   "facade_color": "cream/ivory plaster, grey-brown stone window frames, rusticated lower storey, red-brown painted eave band",
+   "ground_floor": "two arched wooden portals with stone surrounds: a narrower single door on the left, a wide double door on the right; adverts board at left edge; OSM: bakery „Středové pekárny“ node ~s=22",
+   "matched_photos": [
+    "house_04_92_front.jpg",
+    "house_04_92_arkyr.jpg",
+    "house_04_92_portal.jpg"
+   ],
+   "photo_gap": false
+  },
+  {
+   "osm_house_number": 5,
+   "address": "Masarykovo náměstí 5 (č.p. 91)",
+   "role_in_segment": "IN SEGMENT (widest, 17.4 m)",
+   "osm_way_id": 40692346,
+   "ruian_building_ref": "12263478",
+   "osm_tags": {
+    "building": "civic",
+    "building:levels": "4",
+    "building:ruian:type": "15",
+    "ref:ruian:building": "12263478",
+    "source": "cuzk:ruian",
+    "start_date": "1900-12-31"
+   },
+   "footprint_local_m": [
+    [
+     44.07,
+     0.44
+    ],
+    [
+     43.88,
+     0.44
+    ],
+    [
+     43.89,
+     0.62
+    ],
+    [
+     26.66,
+     0.52
+    ],
+    [
+     26.68,
+     0.29
+    ],
+    [
+     27.13,
+     -16.89
+    ],
+    [
+     27.22,
+     -19.97
+    ],
+    [
+     38.2,
+     -19.92
+    ],
+    [
+     38.14,
+     -24.13
+    ],
+    [
+     36.51,
+     -24.08
+    ],
+    [
+     35.71,
+     -40.08
+    ],
+    [
+     42.32,
+     -40.29
+    ],
+    [
+     42.59,
+     -32.77
+    ]
+   ],
+   "footprint_wgs84": [
+    [
+     49.3955922,
+     15.591509
+    ],
+    [
+     49.3955936,
+     15.5915076
+    ],
+    [
+     49.3955927,
+     15.5915056
+    ],
+    [
+     49.3957257,
+     15.5913817
+    ],
+    [
+     49.3957267,
+     15.5913845
+    ],
+    [
+     49.3958049,
+     15.5915894
+    ],
+    [
+     49.3958189,
+     15.5916262
+    ],
+    [
+     49.3957342,
+     15.5917054
+    ],
+    [
+     49.3957547,
+     15.5917543
+    ],
+    [
+     49.395767,
+     15.591742
+    ],
+    [
+     49.3958493,
+     15.5919239
+    ],
+    [
+     49.3957995,
+     15.5919744
+    ],
+    [
+     49.3957616,
+     15.5918881
+    ]
+   ],
+   "facade_start_s_m": 26.66,
+   "facade_end_s_m": 44.07,
+   "facade_width_m": 17.4,
+   "depth_m": 40.9,
+   "front_line_y_m": 0.62,
+   "floors": {
+    "osm_building_levels": "4",
+    "count_from_photos": "OSM: civic, building:levels=4; start_date=1900 (placeholder-looking)"
+   },
+   "height_m": {
+    "ridge_or_roof_top_above_ground_lidar_max": 19.5,
+    "front_zone_roof_height_lidar_median": 16.3,
+    "estimate_note": "LiDAR (CUZK DMP1G-DMR5G) surface height above bare ground; eave height approx = front_zone value minus roof slope, not separately measured",
+    "source": "CUZK DMP1G minus DMR5G, 53 grid samples (3 m grid) inside OSM footprint"
+   },
+   "roof": "unknown",
+   "facade_color": "NO dedicated photo found. Left edge of house_06_90_front.jpg shows a grey/stone-toned ornamented facade at this position (partial, unverified)",
+   "ground_floor": "unknown – OSM POIs: pub „Sport bar“ and bus stop platform are in front of the 5/6 boundary",
+   "matched_photos": [
+    "house_06_90_front.jpg"
+   ],
+   "photo_gap": true
+  },
+  {
+   "osm_house_number": 6,
+   "address": "Masarykovo náměstí 6 (č.p. 90)",
+   "role_in_segment": "IN SEGMENT (last house)",
+   "osm_way_id": 506182577,
+   "ruian_building_ref": "12263460",
+   "osm_tags": {
+    "building": "residential",
+    "building:flats": "4",
+    "building:levels": "3",
+    "building:ruian:type": "3",
+    "ref:ruian:building": "12263460",
+    "source": "cuzk:ruian"
+   },
+   "footprint_local_m": [
+    [
+     42.59,
+     -32.77
+    ],
+    [
+     45.65,
+     -32.92
+    ],
+    [
+     46.02,
+     -24.3
+    ],
+    [
+     47.24,
+     -24.25
+    ],
+    [
+     47.24,
+     -24.52
+    ],
+    [
+     48.88,
+     -24.47
+    ],
+    [
+     48.86,
+     -24.19
+    ],
+    [
+     50.75,
+     -24.12
+    ],
+    [
+     51.5,
+     0.05
+    ],
+    [
+     44.07,
+     0.44
+    ]
+   ],
+   "footprint_wgs84": [
+    [
+     49.3957616,
+     15.5918881
+    ],
+    [
+     49.3957388,
+     15.591912
+    ],
+    [
+     49.3956949,
+     15.5918135
+    ],
+    [
+     49.3956853,
+     15.5918218
+    ],
+    [
+     49.3956866,
+     15.591825
+    ],
+    [
+     49.3956737,
+     15.5918363
+    ],
+    [
+     49.3956725,
+     15.5918329
+    ],
+    [
+     49.3956577,
+     15.5918458
+    ],
+    [
+     49.3955369,
+     15.5915675
+    ],
+    [
+     49.3955922,
+     15.591509
+    ]
+   ],
+   "facade_start_s_m": 44.07,
+   "facade_end_s_m": 51.5,
+   "facade_width_m": 7.4,
+   "depth_m": 33.4,
+   "front_line_y_m": 0.44,
+   "floors": {
+    "osm_building_levels": "3",
+    "count_from_photos": "ground + 3 upper floors visible (OSM levels=3); 2 window axes + narrow side bay"
+   },
+   "height_m": {
+    "ridge_or_roof_top_above_ground_lidar_max": 17.6,
+    "front_zone_roof_height_lidar_median": 13.7,
+    "estimate_note": "LiDAR (CUZK DMP1G-DMR5G) surface height above bare ground; eave height approx = front_zone value minus roof slope, not separately measured",
+    "source": "CUZK DMP1G minus DMR5G, 23 grid samples (3 m grid) inside OSM footprint"
+   },
+   "roof": "eave/cornice visible, roof not",
+   "facade_color": "mint/teal-green plaster with light-grey cornices and window surrounds; plain upper storeys",
+   "ground_floor": "modern shopfront: two large glass display windows left, glass shop door, dark wood/metal door right; street trees (OSM tree ~s=56.7,d=6.8) partly cover facade",
+   "matched_photos": [
+    "house_06_90_front.jpg",
+    "house_06_90_detail.jpg"
+   ],
+   "photo_gap": false
+  },
+  {
+   "osm_house_number": 7,
+   "address": "Masarykovo náměstí 7 (č.p. 89) – „U Mincovny“ / Zlaté slunce, OSM: Steak house Sklípek",
+   "role_in_segment": "SOUTH ANCHOR – corner house adjoining the segment, NOT part of the 51.5 m stretch",
+   "osm_way_id": 40692354,
+   "ruian_building_ref": "12263451",
+   "osm_tags": {
+    "building": "residential",
+    "building:levels": "3",
+    "building:ruian:type": "3",
+    "ref:ruian:building": "12263451",
+    "source": "cuzk:ruian"
+   },
+   "footprint_local_m": [
+    [
+     68.1,
+     -24.24
+    ],
+    [
+     68.45,
+     -17.06
+    ],
+    [
+     69.21,
+     -16.57
+    ],
+    [
+     69.26,
+     -0.32
+    ],
+    [
+     69.75,
+     0.05
+    ],
+    [
+     69.15,
+     0.53
+    ],
+    [
+     68.56,
+     -0.08
+    ],
+    [
+     51.5,
+     0.05
+    ],
+    [
+     50.75,
+     -24.12
+    ],
+    [
+     56.16,
+     -24.11
+    ]
+   ],
+   "footprint_wgs84": [
+    [
+     49.3955248,
+     15.5919732
+    ],
+    [
+     49.395488,
+     15.5918915
+    ],
+    [
+     49.3954798,
+     15.5918912
+    ],
+    [
+     49.3954021,
+     15.5917009
+    ],
+    [
+     49.3953966,
+     15.5917001
+    ],
+    [
+     49.3953989,
+     15.5916901
+    ],
+    [
+     49.3954063,
+     15.591693
+    ],
+    [
+     49.3955369,
+     15.5915675
+    ],
+    [
+     49.3956577,
+     15.5918458
+    ],
+    [
+     49.395616,
+     15.591885
+    ]
+   ],
+   "facade_start_s_m": 51.5,
+   "facade_end_s_m": 69.75,
+   "facade_width_m": 18.2,
+   "depth_m": 24.8,
+   "front_line_y_m": 0.53,
+   "floors": {
+    "osm_building_levels": "3",
+    "count_from_photos": "ground + 2–3 upper floors (OSM levels=3)"
+   },
+   "height_m": {
+    "ridge_or_roof_top_above_ground_lidar_max": 17.9,
+    "front_zone_roof_height_lidar_median": 12.6,
+    "estimate_note": "LiDAR (CUZK DMP1G-DMR5G) surface height above bare ground; eave height approx = front_zone value minus roof slope, not separately measured",
+    "source": "CUZK DMP1G minus DMR5G, 48 grid samples (3 m grid) inside OSM footprint"
+   },
+   "roof": "dark tile/slate roof, onion-domed oriel turret on the corner",
+   "facade_color": "white/very light plaster, corner turret-style oriel with onion dome",
+   "ground_floor": "restaurant/sklípek entrance, side street U Mincovny to the south",
+   "matched_photos": [
+    "house_07_89_front.jpg"
+   ],
+   "photo_gap": false
+  }
+ ],
+ "street_elements_summary": {
+  "bus_stop": 2,
+  "crossing": 1,
+  "poi": 7,
+  "street_lamp": 5,
+  "tree": 4
+ },
+ "street_elements": [
+  {
+   "category": "bus_stop",
+   "osm_node_id": 494236469,
+   "local_s_m": 39.44,
+   "local_d_m": 5.39,
+   "lat": 49.3956042,
+   "lon": 15.5914173,
+   "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "local_ref": "1",
+    "name": "Masarykovo náměstí",
+    "network": "Veřejná doprava Vysočiny",
+    "network:short": "VDV",
+    "network:wikidata": "Q85938572",
+    "operator": "Dopravní podnik města Jihlavy",
+    "operator:short": "DPMJ",
+    "operator:wikidata": "Q18523923",
+    "public_transport": "platform",
+    "route_ref": "4;5;7;8;9;10;12;36",
+    "shelter": "no",
+    "tactile_paving": "yes"
+   }
+  },
+  {
+   "category": "bus_stop",
+   "osm_node_id": 6964067262,
+   "local_s_m": 43.73,
+   "local_d_m": 20.26,
+   "lat": 49.3955005,
+   "lon": 15.5912739,
+   "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Masarykovo náměstí",
+    "network": "Veřejná doprava Vysočiny",
+    "network:short": "VDV",
+    "network:wikidata": "Q85938572",
+    "operator": "Dopravní podnik města Jihlavy",
+    "operator:short": "DPMJ",
+    "operator:wikidata": "Q18523923",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+   }
+  },
+  {
+   "category": "crossing",
+   "osm_node_id": 291090723,
+   "local_s_m": 59.15,
+   "local_d_m": 14.03,
+   "lat": 49.3954115,
+   "lon": 15.591459,
+   "tags": {
+    "crossing:island": "no",
+    "crossing:markings": "yes",
+    "crossing:signals": "no",
+    "highway": "crossing",
+    "tactile_paving": "yes"
+   }
+  },
+  {
+   "category": "poi",
+   "osm_node_id": 3696411742,
+   "local_s_m": 12.78,
+   "local_d_m": 26.49,
+   "lat": 49.3957089,
+   "lon": 15.590976,
+   "tags": {
+    "shop": "fabric"
+   }
+  },
+  {
+   "category": "poi",
+   "osm_node_id": 3392505905,
+   "local_s_m": 13.44,
+   "local_d_m": -13.66,
+   "lat": 49.3958949,
+   "lon": 15.5914521,
+   "tags": {
+    "addr:city": "Jihlava",
+    "addr:housenumber": "3",
+    "addr:postcode": "58601",
+    "addr:street": "Masarykovo náměstí",
+    "name": "Penzion Willa",
+    "tourism": "guest_house"
+   },
+   "inside_building_house_number": 3,
+   "inside_building": 3
+  },
+  {
+   "category": "poi",
+   "osm_node_id": 898770498,
+   "local_s_m": 13.69,
+   "local_d_m": -20.25,
+   "lat": 49.3959243,
+   "lon": 15.5915313,
+   "tags": {
+    "addr:city": "Jihlava",
+    "addr:housenumber": "3",
+    "addr:postcode": "58601",
+    "addr:street": "Masarykovo náměstí",
+    "amenity": "pub",
+    "name": "Pod Radnicí"
+   },
+   "inside_building_house_number": 3,
+   "inside_building": 3
+  },
+  {
+   "category": "poi",
+   "osm_node_id": 448166719,
+   "local_s_m": 14.78,
+   "local_d_m": -4.73,
+   "lat": 49.3958421,
+   "lon": 15.591357,
+   "tags": {
+    "amenity": "pub",
+    "name": "Rolling Stones"
+   },
+   "inside_building_house_number": 3,
+   "inside_building": 3
+  },
+  {
+   "category": "poi",
+   "osm_node_id": 3706694201,
+   "local_s_m": 22.45,
+   "local_d_m": -3.43,
+   "lat": 49.3957769,
+   "lon": 15.5913974,
+   "tags": {
+    "name": "Středovy pekárny",
+    "shop": "bakery",
+    "wheelchair": "no"
+   },
+   "inside_building_house_number": 4,
+   "inside_building": 4
+  },
+  {
+   "category": "poi",
+   "osm_node_id": 3696411740,
+   "local_s_m": 29.61,
+   "local_d_m": 29.33,
+   "lat": 49.3955659,
+   "lon": 15.5910649,
+   "tags": {
+    "shop": "clothes"
+   }
+  },
+  {
+   "category": "poi",
+   "osm_node_id": 448167049,
+   "local_s_m": 55.2,
+   "local_d_m": -2.4,
+   "lat": 49.3955201,
+   "lon": 15.5916231,
+   "tags": {
+    "amenity": "pub",
+    "name": "Sport bar"
+   },
+   "inside_building_house_number": 7,
+   "inside_building": 7
+  },
+  {
+   "category": "street_lamp",
+   "osm_node_id": 4959478750,
+   "local_s_m": 5.08,
+   "local_d_m": 4.61,
+   "lat": 49.3958722,
+   "lon": 15.591177,
+   "tags": {
+    "highway": "street_lamp"
+   }
+  },
+  {
+   "category": "street_lamp",
+   "osm_node_id": 4959477816,
+   "local_s_m": 13.21,
+   "local_d_m": 18.2,
+   "lat": 49.395745,
+   "lon": 15.5910764,
+   "tags": {
+    "highway": "street_lamp"
+   }
+  },
+  {
+   "category": "street_lamp",
+   "osm_node_id": 4959478749,
+   "local_s_m": 32.16,
+   "local_d_m": 4.82,
+   "lat": 49.3956629,
+   "lon": 15.5913711,
+   "tags": {
+    "highway": "street_lamp"
+   }
+  },
+  {
+   "category": "street_lamp",
+   "osm_node_id": 4959477815,
+   "local_s_m": 38.22,
+   "local_d_m": 22.14,
+   "lat": 49.3955339,
+   "lon": 15.5912118,
+   "tags": {
+    "highway": "street_lamp"
+   }
+  },
+  {
+   "category": "street_lamp",
+   "osm_node_id": 4959478748,
+   "local_s_m": 62.44,
+   "local_d_m": 6.12,
+   "lat": 49.3954239,
+   "lon": 15.5915757,
+   "tags": {
+    "highway": "street_lamp"
+   }
+  },
+  {
+   "category": "tree",
+   "osm_node_id": 1840959249,
+   "local_s_m": -11.58,
+   "local_d_m": 4.84,
+   "lat": 49.3959992,
+   "lon": 15.5910532,
+   "tags": {
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree"
+   }
+  },
+  {
+   "category": "tree",
+   "osm_node_id": 1840959233,
+   "local_s_m": -0.96,
+   "local_d_m": 4.52,
+   "lat": 49.3959191,
+   "lon": 15.5911341,
+   "tags": {
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree"
+   }
+  },
+  {
+   "category": "tree",
+   "osm_node_id": 1840959230,
+   "local_s_m": 8.11,
+   "local_d_m": 4.84,
+   "lat": 49.3958478,
+   "lon": 15.5911962,
+   "tags": {
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree"
+   }
+  },
+  {
+   "category": "tree",
+   "osm_node_id": 1840959200,
+   "local_s_m": 56.73,
+   "local_d_m": 6.83,
+   "lat": 49.3954644,
+   "lon": 15.5915259,
+   "tags": {
+    "leaf_cycle": "deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree"
+   }
+  }
+ ],
+ "street_ways_local": [
+  {
+   "osm_way_id": 173249069,
+   "tags": {
+    "bicycle": "yes",
+    "covered": "no",
+    "emergency": "yes",
+    "highway": "residential",
+    "maxspeed": "30",
+    "motor_vehicle": "delivery",
+    "name": "Masarykovo náměstí",
+    "psv": "yes",
+    "ref:ruian:street": "171441",
+    "surface": "sett",
+    "trolley_wire": "yes"
+   },
+   "polyline_local_m": [
+    [
+     70.58,
+     16.04
+    ],
+    [
+     64.24,
+     14.74
+    ],
+    [
+     59.15,
+     14.03
+    ],
+    [
+     41.28,
+     12.42
+    ],
+    [
+     36.33,
+     11.98
+    ]
+   ]
+  },
+  {
+   "osm_way_id": 368766534,
+   "tags": {
+    "crossing": "marked",
+    "crossing:markings": "yes",
+    "footway": "crossing",
+    "highway": "footway",
+    "surface": "sett"
+   },
+   "polyline_local_m": [
+    [
+     58.6,
+     22.18
+    ],
+    [
+     59.15,
+     14.03
+    ],
+    [
+     59.99,
+     1.89
+    ]
+   ]
+  },
+  {
+   "osm_way_id": 506174941,
+   "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "surface": "sett"
+   },
+   "polyline_local_m": [
+    [
+     -11.48,
+     17.21
+    ],
+    [
+     -7.22,
+     16.87
+    ],
+    [
+     11.3,
+     17.02
+    ],
+    [
+     32.03,
+     18.38
+    ],
+    [
+     44.29,
+     19.14
+    ],
+    [
+     58.6,
+     22.18
+    ]
+   ]
+  },
+  {
+   "osm_way_id": 506176535,
+   "tags": {
+    "highway": "footway",
+    "surface": "sett"
+   },
+   "polyline_local_m": [
+    [
+     -28.59,
+     1.05
+    ],
+    [
+     59.99,
+     1.89
+    ]
+   ]
+  },
+  {
+   "osm_way_id": 506176556,
+   "tags": {
+    "highway": "footway"
+   },
+   "polyline_local_m": [
+    [
+     59.99,
+     1.89
+    ],
+    [
+     71.94,
+     1.8
+    ],
+    [
+     87.22,
+     4.11
+    ],
+    [
+     100.56,
+     6.44
+    ],
+    [
+     114.29,
+     9.08
+    ]
+   ]
+  },
+  {
+   "osm_way_id": 506177299,
+   "tags": {
+    "highway": "footway",
+    "surface": "sett"
+   },
+   "polyline_local_m": [
+    [
+     75.68,
+     29.0
+    ],
+    [
+     65.19,
+     23.55
+    ],
+    [
+     58.6,
+     22.18
+    ]
+   ]
+  },
+  {
+   "osm_way_id": 506177306,
+   "tags": {
+    "highway": "footway"
+   },
+   "polyline_local_m": [
+    [
+     -11.48,
+     17.21
+    ],
+    [
+     -14.29,
+     45.97
+    ]
+   ]
+  },
+  {
+   "osm_way_id": 744085650,
+   "tags": {
+    "bicycle": "yes",
+    "covered": "no",
+    "emergency": "yes",
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "30",
+    "motor_vehicle": "delivery",
+    "name": "Masarykovo náměstí",
+    "psv": "yes",
+    "ref:ruian:street": "171441",
+    "surface": "sett",
+    "trolley_wire": "yes"
+   },
+   "polyline_local_m": [
+    [
+     36.33,
+     11.98
+    ],
+    [
+     -7.47,
+     11.13
+    ],
+    [
+     -22.65,
+     10.7
+    ],
+    [
+     -29.23,
+     10.52
+    ],
+    [
+     -59.63,
+     8.81
+    ]
+   ]
+  },
+  {
+   "osm_way_id": 1330583706,
+   "tags": {
+    "highway": "footway",
+    "surface": "paving_stones"
+   },
+   "polyline_local_m": [
+    [
+     -29.81,
+     18.65
+    ],
+    [
+     -11.48,
+     17.21
+    ]
+   ]
+  }
+ ],
+ "comparison_photos": [
+  {
+   "file": "street_view_radnice_and_row_2.jpg",
+   "purpose": "Radnice + neighbours seen from the square; match building heights, roof, lamp and bench positions",
+   "camera_local": {
+    "s_m": -30.0,
+    "d_m": 25.0,
+    "height_m": 1.6
+   },
+   "camera_source": "ESTIMATED from the visible scale (Radnice facade ~33 m wide fills ~45% of the frame => ~25-30 m away; north gable end of the roof visible => camera north of the facade centre). The photo EXIF GPS (49.396169, 15.590314 => local s=-55.7, d=40.5) is ~68 m from the facade and inconsistent with the visible scale, so it was NOT used.",
+   "view_direction_deg_from_north": 89.0,
+   "view_direction_note": "looking towards the Radnice (ENE, approx bearing 60-70 deg); the facade line itself runs at bearing 148.3",
+   "confidence": "low-medium"
+  },
+  {
+   "file": "house_02_96_front.jpg",
+   "purpose": "frontal check of č.o.2 (green house): window axes, ground floor, lamp in front",
+   "camera_local": {
+    "s_m": 4.5,
+    "d_m": 13.0,
+    "height_m": 1.6
+   },
+   "camera_source": "ESTIMATED from visible features (facade fills frame, lamp/bus-stop sign in front of centre axis, camera on opposite pavement); +-3 m",
+   "view_direction_deg_from_north": 58.3,
+   "view_direction_note": "perpendicular to the facade line, looking at the facade",
+   "confidence": "low-medium"
+  },
+  {
+   "file": "house_04_92_front.jpg",
+   "purpose": "frontal check of č.o.4 (cream house with oriel and two portals)",
+   "camera_local": {
+    "s_m": 22.5,
+    "d_m": 12.0,
+    "height_m": 1.6
+   },
+   "camera_source": "ESTIMATED (see above); +-3 m",
+   "view_direction_deg_from_north": 58.3,
+   "view_direction_note": "perpendicular to facade, slight upward tilt",
+   "confidence": "low-medium"
+  },
+  {
+   "file": "street_view_row_south_oblique.jpg",
+   "purpose": "oblique street-level overview: Radnice at left, č.o.2 and č.o.3 at right, pavement, zebra crossing, lamp, cobbled road",
+   "camera_local": {
+    "s_m": -12.0,
+    "d_m": 14.0,
+    "height_m": 1.5
+   },
+   "camera_source": "ESTIMATED (standing on the far side of the road in front of the Radnice, left portal aligned with a zebra crossing); +-6 m",
+   "view_direction_deg_from_north": 83.3,
+   "view_direction_note": "looking ENE/E, rotated ~25 deg from the facade normal towards the south",
+   "confidence": "low"
+  }
+ ],
+ "photo_index": [
+  {
+   "file": "house_01_radnice_front.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Jihlava_náměstí_radnice_2.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "VitVit"
+  },
+  {
+   "file": "street_view_radnice_and_row_1.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Jihlava_náměstí_s_radnicí.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "VitVit"
+  },
+  {
+   "file": "street_view_radnice_and_row_2.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Jihlava_03.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "PaulT (Gunther Tschuch)"
+  },
+  {
+   "file": "street_view_row_south_oblique.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Radnicejihlava.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Natálie Kristýnková"
+  },
+  {
+   "file": "street_view_radnice_bus.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:RadniceBusJihlava.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Zaerikk"
+  },
+  {
+   "file": "house_01_radnice_front_2.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Radnice_Jihlava.jpg",
+   "license": "CC BY 3.0",
+   "author": "Schuminka janička"
+  },
+  {
+   "file": "house_02_96_front.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Jihlava,-Masarykovo-nám.-96-(2).jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "NoJin"
+  },
+  {
+   "file": "house_04_92_front.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Jihlava,-Masarykovo-nám.-92-(4).jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "NoJin"
+  },
+  {
+   "file": "house_04_92_arkyr.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Jihlava,_Masarykovo_náměstí_4,_arkýř.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Palickap"
+  },
+  {
+   "file": "house_04_92_portal.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Jihlava,_Masarykovo_náměstí_4,_portál.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Palickap"
+  },
+  {
+   "file": "house_06_90_front.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Jihlava,-Masarykovo-nám.-90-(6).jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "NoJin"
+  },
+  {
+   "file": "house_06_90_detail.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Jihlava,-Masarykovo-nám.-90-(6)-detail.jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "NoJin"
+  },
+  {
+   "file": "house_07_89_front.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Jihlava,-Masarykovo-nám.,-U-mincovny-89-(7).jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "NoJin"
+  }
+ ],
+ "gaps": [
+  "No frontal photo for č.o.3 (č.p.95) and č.o.5 (č.p.91) on Commons; colours of 3 (pink) and 5 (grey) only from partial views.",
+  "Roof shapes/colours of č.o.2-6 not visible in any ground-level photo; LiDAR gives heights only. A roof-shape pass needs aerial/oblique orthophoto (ČÚZK ortofoto is open but was not processed).",
+  "OSM has NO window/door/facade-colour/roof tags for these buildings; every colour/floor description is from photos (visual).",
+  "Road/sidewalk widths and kerb heights are not mapped in OSM: values given are estimates.",
+  "OSM has no traffic signs, no lamp heights/types, no bench positions within this stretch; 5 street lamps, 4 trees, 2 bus stops, crossings are mapped.",
+  "Photos are 2009-2025 and mixed: shop signs/advertising change frequently; the green-house/sidewalk photos (NoJin) are 768-1024 px only (low-res).",
+  "EU-DEM (25 m) differs from LiDAR by ~5.7 m (surface model incl. buildings) – use only ČÚZK DMR 5G for terrain."
+ ]
+}
